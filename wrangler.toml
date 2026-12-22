@@ -33,10 +33,10 @@ crons = ["0 * * * *"]
 
 [[kv_namespaces]]
 binding = "ENI_KV" # 代码优先读 ENI_KV，其次读 KV
-id = "你的_KV_ID" # 你的 KV 命名空间 ID (请替换为实际的 32 位字母数字组合)
+id = "d64ec1a704d445d5b93c2e3644d16656" # 你的 KV 命名空间 ID (请替换为实际的 32 位字母数字组合)
 
 # D1 数据库绑定声明 (D1 Database Binding)
 [[d1_databases]]
 binding = "DB" # 代码中调用该数据库的变量名
-database_name = "你的数据库名称" # 你的 D1 数据库的名称
-database_id = "你的_D1_ID" # 你的 D1 数据库 ID (请替换为实际的 UUID 格式)
+database_name = "iu_logs" # 你的 D1 数据库的名称
+database_id = "b55dd412-e1eb-4895-824d-45eaa61bec51" # 你的 D1 数据库 ID (请替换为实际的 UUID 格式)
